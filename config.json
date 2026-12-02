@@ -1,6 +1,6 @@
 {
-  "serverHost": "example.aternos.me",
-  "serverPort": 12345,
-  "botUsername": "MyBot",
+  "serverHost": "playwarrior.aternos.me",
+  "serverPort": 45030,
+  "botUsername": "debloxsler",
   "botChunk": 1
 }
